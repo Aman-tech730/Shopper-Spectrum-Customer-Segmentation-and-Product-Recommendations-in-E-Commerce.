@@ -2,7 +2,7 @@
 
 Customer segmentation and product recommendations on e-commerce transaction data.
 
-**Live app:** (yahan apna streamlit.app link daalein)
+**Live app:** (https://qjdghxkdd9yyzpwkuxxrfs.streamlit.app/)
 
 ## Features
 - **Product recommendations:** 5 similar products using item-based collaborative filtering (cosine similarity)
